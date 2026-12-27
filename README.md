@@ -1,3 +1,10 @@
+# This version of MPD has been modified
+Modifications are (C) 2026 Cadence (twonum.org)
+
+The modifications include:
+- Adding Arranger, English_Artist, and English_Title tags
+- This notice
+
 # Music Player Daemon
 
 http://www.musicpd.org
