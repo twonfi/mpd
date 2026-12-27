@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 // Copyright The Music Player Daemon Project
+// Tag modifications (adding ARRANGER and ENGLISH_*) (C) 2026 Cadence (twonum.org)
 
 #include "AllowedTags.hxx"
 #include "tag/Mask.hxx"
@@ -19,6 +20,9 @@ static constexpr TagType sticker_allowed_tags_init[] = {
 	TAG_ENSEMBLE,
 	TAG_LOCATION,
 	TAG_LABEL,
+    TAG_ARRANGER,
+    TAG_ENGLISH_ARTIST,
+    TAG_ENGLISH_TITLE,
 	TAG_MUSICBRAINZ_ARTISTID,
 	TAG_MUSICBRAINZ_ALBUMID,
 	TAG_MUSICBRAINZ_ALBUMARTISTID,

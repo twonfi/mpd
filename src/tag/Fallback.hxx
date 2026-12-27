@@ -43,6 +43,10 @@ ApplyTagFallback(TagType type, F &&f) noexcept
 		/* fall back to "Composer" if no "ComposerSort" was found */
 		return f(TAG_COMPOSER);
 
+	if (type == TAG_ARRANGER_SORT)
+		/* fall back to "Arranger" if no "ArrangerSort" was found */
+		return f(TAG_ARRANGER);
+
 	return false;
 }
 

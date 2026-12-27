@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 // Copyright The Music Player Daemon Project
+// Tag modifications (adding ARRANGER and ENGLISH_*) (C) 2026 Cadence (twonum.org)
 
 #include "Names.hxx"
 #include "Table.hxx"
@@ -37,6 +38,11 @@ static constexpr struct tag_table tag_item_names_init[] = {
 	{"DiscSubtitle", TAG_DISCSUBTITLE},
 	{"Label", TAG_LABEL},
 	{"ReleaseType", TAG_RELEASETYPE},
+
+	{"Arranger", TAG_ARRANGER},
+	{"ArrangerSort", TAG_ARRANGER_SORT},
+	{"English_Artist", TAG_ENGLISH_ARTIST},
+	{"English_Title", TAG_ENGLISH_TITLE},
 
 	/* MusicBrainz tags from http://musicbrainz.org/doc/MusicBrainzTag */
 	{"MUSICBRAINZ_ARTISTID", TAG_MUSICBRAINZ_ARTISTID},

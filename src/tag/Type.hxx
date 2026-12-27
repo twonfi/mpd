@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 // Copyright The Music Player Daemon Project
+// Tag modifications (adding ARRANGER and ENGLISH_*) (C) 2026 Cadence (twonum.org)
 
 #pragma once
 
@@ -39,6 +40,11 @@ enum TagType : uint8_t {
 	TAG_DISCSUBTITLE,
 	TAG_LABEL,
 	TAG_RELEASETYPE,
+
+    TAG_ARRANGER,
+    TAG_ARRANGER_SORT,
+    TAG_ENGLISH_ARTIST,
+    TAG_ENGLISH_TITLE,
 
 	TAG_MUSICBRAINZ_ARTISTID,
 	TAG_MUSICBRAINZ_ALBUMID,
