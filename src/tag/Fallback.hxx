@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 // Copyright The Music Player Daemon Project
+// Tag modifications (adding ARRANGER and ENGLISH_*) (C) 2026 Cadence (twonum.org)
 
 #ifndef MPD_TAG_FALLBACK_HXX
 #define MPD_TAG_FALLBACK_HXX
